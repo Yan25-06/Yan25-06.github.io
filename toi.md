@@ -1,20 +1,20 @@
 ---
 layout: page
-title: TÊN CỦA TÔI
+title: Huy Toàn
 permalink: /toi/
 ---
 
-# TÊN CỦA TÔI
+# Huy Toàn
 
 > Thay "TÊN CỦA TÔI" ở 2 chỗ phía trên (dòng `title:` và dòng `#`) bằng tên thật của bạn.
 
 ## Giới thiệu
 
-Xin chào, mình là **TÊN CỦA TÔI**. Đây là trang cá nhân trong bài tập GitHub Pages.
+Xin chào, mình là **Huy Toàn**. Đây là trang cá nhân trong bài tập GitHub Pages.
 
 ## Thông tin
 
-- **Họ tên:** TÊN CỦA TÔI
+- **Họ tên:** Huy Toàn
 - **MSSV:** (điền mã số sinh viên)
 - **Lớp / Môn:** Kỹ thuật phần mềm
 - **Email:** (điền email)
