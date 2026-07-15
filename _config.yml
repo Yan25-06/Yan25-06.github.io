@@ -1,0 +1,11 @@
+title: Kiến trúc phần mềm
+description: Bài tập GitHub Pages với Jekyll — 3 file Markdown, HTML được sinh sẵn (SSG).
+theme: minima
+
+# Thứ tự các trang hiển thị trên thanh menu (header)
+header_pages:
+  - toi.md
+  - ban-toi.md
+
+# Encoding tiếng Việt
+encoding: utf-8
