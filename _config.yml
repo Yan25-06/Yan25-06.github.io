@@ -7,5 +7,14 @@ header_pages:
   - toi.md
   - ban-toi.md
 
+# Repo dùng cho phần gọi API (chữ A của JAM) — assets/js/jam.js đọc giá trị này
+github_repo: Yan25-06/Yan25-06.github.io
+
+# Không đưa file hướng dẫn / file build vào site
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
 # Encoding tiếng Việt
 encoding: utf-8

@@ -1,17 +1,30 @@
 # Hướng dẫn publish lên GitHub Pages (Jekyll)
 
-Site này gồm **3 file Markdown** — GitHub Pages sẽ tự chạy **Jekyll (SSG)** để gen ra HTML.
+Site minh hoạ **đủ 3 chữ của JAMstack**. GitHub Pages tự chạy **Jekyll (SSG)** để gen ra HTML.
 
 ```
-_config.yml     ← cấu hình + menu
-index.md        ← Kiến trúc phần mềm (trang chủ)
-toi.md          ← Trang tên tôi
-ban-toi.md      ← Trang tên bạn tôi
+_config.yml       ← cấu hình + menu + github_repo (M)
+index.md          ← Kiến trúc phần mềm (trang chủ)   (M)
+toi.md            ← Trang tên tôi                    (M)
+ban-toi.md        ← Trang tên bạn tôi                (M)
+assets/js/jam.js  ← JS chạy ở trình duyệt, gọi GitHub REST API  (J + A)
 ```
 
-## Bước 1 — Sửa tên
-- Trong `toi.md`: thay `TÊN CỦA TÔI` bằng tên bạn.
-- Trong `ban-toi.md`: thay `TÊN BẠN TÔI` bằng tên bạn của bạn.
+| Chữ | Cài bằng gì | Ở đâu |
+|---|---|---|
+| **M**arkup | Jekyll build `.md` → HTML tĩnh | 3 file `.md` + `_config.yml` |
+| **J**avaScript | `fetch` + `setInterval` chạy trên trình duyệt | `assets/js/jam.js` |
+| **A**PIs | GitHub REST API `api.github.com` | gọi trong `assets/js/jam.js` |
+
+## Bước 1 — Khai tên repo
+Sửa **một dòng** trong `_config.yml`:
+
+```yaml
+github_repo: <username>/<username>.github.io
+```
+
+`assets/js/jam.js` đọc giá trị này qua Liquid (`{{ site.github_repo }}`) lúc build — **không hard-code
+tên repo trong JavaScript**.
 
 ## Bước 2 — Tạo repo trên GitHub
 Tạo repo tên đúng chuẩn: **`<username>.github.io`**

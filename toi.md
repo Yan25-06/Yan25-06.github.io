@@ -6,8 +6,6 @@ permalink: /toi/
 
 # Huy Toàn
 
-> Thay "TÊN CỦA TÔI" ở 2 chỗ phía trên (dòng `title:` và dòng `#`) bằng tên thật của bạn.
-
 ## Giới thiệu
 
 Xin chào, mình là **Huy Toàn**. Đây là trang cá nhân trong bài tập GitHub Pages.
